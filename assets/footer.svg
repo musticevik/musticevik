@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+<style>.ln{animation:ln 6s ease-in-out infinite}@keyframes ln{0%{stroke-dashoffset:1100}50%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-1100}}</style>
+<line class="ln" x1="50" y1="30" x2="1150" y2="30" stroke="#2ECC71" stroke-width="2" stroke-dasharray="1100" stroke-dashoffset="1100" stroke-linecap="round"/>
+<text x="600" y="84" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#8b949e">Building small products people actually keep on their phones.</text>
+</svg>
